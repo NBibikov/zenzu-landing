@@ -2,7 +2,7 @@
 import LegalLayout from '../layouts/LegalLayout.astro'
 ---
 
-<LegalLayout title="Privacy Policy">
+<LegalLayout title="Privacy Policy" updated="December 28, 2026">
 
 <h2>Introduction</h2>
 <p>Zenzu ("we", "our", "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use our language learning application and website (zenzu.app).</p>
@@ -10,16 +10,52 @@ import LegalLayout from '../layouts/LegalLayout.astro'
 <h2>Information We Collect</h2>
 
 <h3>Account Information</h3>
-<p>When you sign up, we collect your email address and display name through Google Sign-In. We do not store your Google password.</p>
+<p>When you sign up, we collect your email address and display name through Google or Apple sign-in. We do not store your Google password.</p>
 
 <h3>Learning Data</h3>
 <p>We store your flashcard decks, vocabulary progress, course completion scores, podcast listening positions, and video watch history. This data is essential for providing personalized learning experience and spaced repetition scheduling.</p>
 
 <h3>Usage Analytics</h3>
-<p>We collect anonymized error reports and crash data to improve app stability. This includes device type, operating system version, and error details. We do not track browsing behavior or sell data to advertisers.</p>
+<p>We collect error reports and crash data, linked to your account id, to improve app stability. This includes device type, operating system version, and error details. We use Google Firebase Analytics to see which features are used. Events are linked to your account id. They do not contain your texts. We do not track browsing behavior or sell data to advertisers.</p>
 
 <h3>Audio & TTS</h3>
 <p>When you use text-to-speech features, the text is sent to a cloud provider for audio generation. Generated audio is cached on our servers for performance. We do not use your audio requests for training purposes.</p>
+
+<h2>AI features and the companies that process your data</h2>
+<p>Some features need an AI service of another company. When you use one of these features, we send that company the content the feature needs.</p>
+
+<p><strong>Google (Gemini API)</strong></p>
+<ul>
+  <li>Lisa, the AI coach: your messages, your display name if you set one, and learning data that helps her answer, such as your level and your words.</li>
+  <li>Voice talks with Lisa: your voice goes from your device directly to Google while you talk. Google returns the voice of Lisa and a text of the talk.</li>
+  <li>Exam Writing: your essay, the task and your feedback language, to estimate a band and write feedback.</li>
+  <li>Exam Speaking: your voice during the test, as in a voice talk with Lisa. After the test, the text of the talk, to estimate a band and write feedback.</li>
+  <li>Other text you ask us to check, translate or turn into cards.</li>
+  <li>Photos you import, to find the text and words in them.</li>
+</ul>
+
+<p><strong>AssemblyAI</strong></p>
+<ul>
+  <li>Reciting: the recording of your recitation, to turn it into text. We ask AssemblyAI to delete the recording and the text when the check ends.</li>
+</ul>
+
+<p><strong>xAI</strong></p>
+<ul>
+  <li>Text-to-speech: the text that is read aloud.</li>
+</ul>
+
+<p><strong>fal.ai</strong></p>
+<ul>
+  <li>Images for cards and decks: a description of the picture.</li>
+</ul>
+
+<p>We use the paid Gemini API. Under its terms, Google does not use your content to improve its products. Google keeps logs of requests and answers for a limited time to detect misuse and to meet legal duties. See the <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a>.</p>
+
+<p><strong>What we keep.</strong> We do not store the audio of voice talks or of the Speaking test. We store your essays, the text of your talks, and the bands and feedback. They are deleted when you delete your account.</p>
+
+<p><strong>Bands are estimates.</strong> An AI model makes the exam bands. They are not official IELTS results, and they can be wrong. Do not use them as proof of your level.</p>
+
+<p><strong>Your choice.</strong> You can use Zenzu without the exam Writing and Speaking checks and without voice talks. Do not put private information about yourself or other people in an essay or a talk.</p>
 
 <h2>How We Use Your Information</h2>
 <ul>
@@ -31,18 +67,19 @@ import LegalLayout from '../layouts/LegalLayout.astro'
 </ul>
 
 <h2>Data Storage & Security</h2>
-<p>Your data is stored in a secure cloud database with row-level security policies. Each user can only access their own data. All communication is encrypted via HTTPS/TLS. We do not sell, share, or rent your personal information to third parties.</p>
+<p>Your data is stored in a secure cloud database with row-level security policies. Each user can only access their own data. All communication is encrypted via HTTPS/TLS. We do not sell or rent your personal information. We share it only with the companies that run the features described on this page.</p>
 
 <h2>Third-Party Services</h2>
 <p>We use trusted third-party services to provide core functionality:</p>
 <ul>
   <li>Cloud database and user authentication</li>
-  <li>Social sign-in providers (Google)</li>
+  <li>Social sign-in providers (Google, Apple)</li>
   <li>Error monitoring and crash reporting</li>
   <li>AI-powered transcription, translation, and content generation</li>
   <li>Text-to-speech audio synthesis</li>
   <li>Image generation for visual content</li>
   <li>Cloud hosting and content delivery</li>
+  <li>Subscription management (RevenueCat)</li>
 </ul>
 <p>These services process data only as necessary to provide their functionality. We do not share your personal data with these services beyond what is required for the Service to operate.</p>
 

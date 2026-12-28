@@ -6,9 +6,10 @@ import { t } from '../i18n'
 
 interface Props {
   title: string
+  updated?: string
 }
 
-const { title } = Astro.props
+const { title, updated = 'December 4, 2026' } = Astro.props
 const locale = 'en'
 const strings = t(locale)
 ---
@@ -23,7 +24,7 @@ const strings = t(locale)
       prose-p:text-ink-2 prose-li:text-ink-2
     ">
       <h1>{title}</h1>
-      <p class="text-sm !text-ink-3 !mt-0">Last updated: December 4, 2026</p>
+      <p class="text-sm !text-ink-3 !mt-0">Last updated: {updated}</p>
       <hr class="!mt-4 !mb-8 border-rule" />
       <slot />
     </article>
