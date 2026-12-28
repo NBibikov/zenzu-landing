@@ -4,7 +4,7 @@ import LegalLayout from '../layouts/LegalLayout.astro'
 
 <LegalLayout title="Delete your Zenzu account" updated="December 28, 2026">
 
-<p>You can delete your Zenzu account, and everything stored with it, from
+<p>You can delete your Zenzu account, and the data stored with it, from
 inside the app. No email or request to us is needed.</p>
 
 <h2>How to delete your account</h2>
@@ -36,7 +36,18 @@ on the account and we will delete it for you.</p>
 </ul>
 
 <h2>What is kept</h2>
-<p>Two things outlive the account, and neither identifies you:</p>
+<p>Some technical records stay for a limited time after the deletion. They
+carry your account id, a random code:</p>
+<ul>
+  <li><strong>Crash and error reports</strong> (Sentry) — deleted
+  automatically after 90 days at most. Reports from app versions older than
+  December 28, 2026 can also contain your email address and name.</li>
+  <li><strong>Usage events</strong> (Google Firebase Analytics) — which
+  features were used. Events linked to your account id are deleted
+  automatically after 14 months at most.</li>
+</ul>
+
+<p>Two more things stay, and neither identifies you:</p>
 <ul>
   <li><strong>Shared content caches</strong> — for example subtitles fetched
   for a YouTube video. These are stored per video, not per person, and are
@@ -45,7 +56,8 @@ on the account and we will delete it for you.</p>
   account, device or personal identifier.</li>
 </ul>
 
-<p>There is no retention period and no grace period: once deletion completes,
-your data is gone from our systems and cannot be restored.</p>
+<p>There is no grace period: once deletion completes, the deleted data cannot
+be restored. To ask about the technical records, write to
+<a href="mailto:hello@zenzu.app">hello@zenzu.app</a>.</p>
 
 </LegalLayout>
