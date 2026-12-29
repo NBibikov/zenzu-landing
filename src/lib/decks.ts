@@ -26,9 +26,8 @@ export interface Deck {
 const catalog = catalogJson as Deck[]
 
 // Target languages a learner can pick in the app today (the app's
-// Languages.canLearn). "pt" is still "soon": its page would send people to
-// a course that does not exist. Add it here when it ships.
-export const TARGET_LANGUAGES = ['en', 'de', 'fr', 'es'] as const
+// Languages.canLearn).
+export const TARGET_LANGUAGES = ['en', 'de', 'fr', 'es', 'pt'] as const
 export type TargetLanguage = (typeof TARGET_LANGUAGES)[number]
 
 // The page copy is Ukrainian, so the language is named in Ukrainian.
@@ -37,6 +36,7 @@ export const LANGUAGE_NAMES: Record<TargetLanguage, string> = {
   de: 'Німецька',
   fr: 'Французька',
   es: 'Іспанська',
+  pt: 'Португальська',
 }
 
 /** Google Play link. With a deck, it carries the install referrer the app reads on first launch. */

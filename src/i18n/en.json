@@ -17,8 +17,7 @@
     "subheadline": "Paste a YouTube link — your cards are ready. The same with podcasts, articles and books.",
     "ctaSecondary": "See how it works",
     "appStoreBadge": "Now available on iOS and Android",
-    "supported": "English · German · French · Spanish",
-    "comingSoon": "Portuguese: coming soon"
+    "supported": "English · German · French · Spanish · Portuguese"
   },
   "screens": {
     "title": "A look inside",
@@ -122,7 +121,7 @@
     },
     "courses": {
       "title": "AI Courses",
-      "desc": "Grammar and vocabulary lessons for English, German, French, and Spanish, prepared in advance and sorted by CEFR level, from A1 (beginner) to C1 (advanced).",
+      "desc": "Grammar and vocabulary lessons for English, German, French, Spanish, and Portuguese, prepared in advance and sorted by CEFR level, from A1 (beginner) to C1 (advanced).",
       "more": {
         "what": "Work through grammar and vocabulary lessons for English, German, French or Spanish, level by level from A1, up to C1 where the lessons are ready. A lesson appears only when a version for your language is ready; the German, French and Spanish courses also use the English version. So for now some language pairs have only part of the lessons, or none yet. Words from a lesson can go into your decks for review.",
         "how": "A lesson has stages such as new words, grammar, a dialogue and a recap, each with exercises: multiple choice, gap fill, matching, sentence building and dictation. Later lessons bring back earlier words with their translation. A short placement test sets your level; all levels up to it are open, and without the test you start at A1.",
@@ -338,7 +337,7 @@
       },
       {
         "q": "Which languages can I learn with Zenzu?",
-        "a": "English, German, French and Spanish. Portuguese is coming soon. The app interface and the AI coach work in English, Ukrainian, German, French, Spanish and Portuguese."
+        "a": "English, German, French, Spanish and Portuguese (Brazilian). The app interface and the AI coach work in English, Ukrainian, German, French, Spanish and Portuguese."
       },
       {
         "q": "Which devices does Zenzu run on?",

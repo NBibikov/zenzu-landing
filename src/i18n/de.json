@@ -17,8 +17,7 @@
     "subheadline": "Füge einen YouTube-Link ein — deine Karten sind fertig. Genauso mit Podcasts, Artikeln und Büchern.",
     "ctaSecondary": "Sieh, wie es funktioniert",
     "appStoreBadge": "Jetzt für iOS und Android verfügbar",
-    "supported": "Englisch · Deutsch · Französisch · Spanisch",
-    "comingSoon": "Portugiesisch — demnächst verfügbar"
+    "supported": "Englisch · Deutsch · Französisch · Spanisch · Portugiesisch"
   },
   "screens": {
     "title": "Ein Blick hinein",
@@ -122,7 +121,7 @@
     },
     "courses": {
       "title": "KI-Kurse",
-      "desc": "Grammatik- und Vokabellektionen für Englisch, Deutsch, Französisch und Spanisch — im Voraus vorbereitet und nach GER-Niveau sortiert, von A1 (Anfänger) bis C1 (fortgeschritten).",
+      "desc": "Grammatik- und Vokabellektionen für Englisch, Deutsch, Französisch, Spanisch und Portugiesisch — im Voraus vorbereitet und nach GER-Niveau sortiert, von A1 (Anfänger) bis C1 (fortgeschritten).",
       "more": {
         "what": "Lerne Grammatik und Wortschatz in Lektionen für Englisch, Deutsch, Französisch oder Spanisch, Niveau für Niveau ab A1 und bis C1, wo die Lektionen fertig sind. Eine Lektion erscheint nur, wenn eine Fassung für deine Sprache fertig ist; die Kurse für Deutsch, Französisch und Spanisch nutzen auch die englische Fassung. Daher gibt es für manche Sprachpaare vorerst nur einen Teil der Lektionen oder noch gar keine. Wörter aus einer Lektion kannst du zum Wiederholen in deine Stapel übernehmen.",
         "how": "Eine Lektion hat Abschnitte wie neue Wörter, Grammatik, einen Dialog und eine Zusammenfassung, jeweils mit Übungen: Multiple Choice, Lückentext, Zuordnen, Sätze bauen und Diktat. Spätere Lektionen greifen frühere Wörter mit ihrer Übersetzung wieder auf. Ein kurzer Einstufungstest legt dein Niveau fest; alle Stufen bis dahin sind offen, ohne Test beginnst du bei A1.",
@@ -338,7 +337,7 @@
       },
       {
         "q": "Welche Sprachen kann ich mit Zenzu lernen?",
-        "a": "Englisch, Deutsch, Französisch und Spanisch. Portugiesisch folgt bald. Die Oberfläche und der KI-Coach sprechen Deutsch, Englisch, Ukrainisch, Französisch, Spanisch und Portugiesisch."
+        "a": "Englisch, Deutsch, Französisch, Spanisch und Portugiesisch (brasilianisch). Die Oberfläche und der KI-Coach sprechen Deutsch, Englisch, Ukrainisch, Französisch, Spanisch und Portugiesisch."
       },
       {
         "q": "Auf welchen Geräten läuft Zenzu?",

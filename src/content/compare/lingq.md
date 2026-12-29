@@ -3,7 +3,7 @@ competitor: LingQ
 title: "Zenzu vs LingQ: Learning Languages from Real Content"
 description: "LingQ is a reading-and-listening platform with a huge library and 50+ languages. Zenzu turns YouTube, podcasts and articles into FSRS flashcards. Compared."
 updated: "2026-09-23"
-verdict: "Choose LingQ if you want a large ready-made library, a reading-first workflow and support for more than 50 languages. Choose Zenzu if you study English, German, French or Spanish and want what you read and watch to turn into flashcards scheduled by FSRS-6, with an AI coach that explains things in your own language. Both are built on the same idea: you learn best from real, interesting content."
+verdict: "Choose LingQ if you want a large ready-made library, a reading-first workflow and support for more than 50 languages. Choose Zenzu if you study English, German, French, Spanish or Portuguese and want what you read and watch to turn into flashcards scheduled by FSRS-6, with an AI coach that explains things in your own language. Both are built on the same idea: you learn best from real, interesting content."
 rows:
   - feature: "Core approach"
     zenzu: "Import content, save words and phrases as cards, review with spaced repetition"
@@ -18,7 +18,7 @@ rows:
     zenzu: "Lisa, an AI coach replying in your language; AI courses sorted by CEFR level"
     other: "AI transcription, AI voices, AI-simplified lessons, an AI chat assistant"
   - feature: "Languages to learn"
-    zenzu: "English, German, French, Spanish"
+    zenzu: "English, German, French, Spanish, Portuguese"
     other: "50+"
   - feature: "Platforms"
     zenzu: "iPhone and iPad (iOS 15+), Android, web"
@@ -32,7 +32,7 @@ sources:
 
 ## Where LingQ is the better choice
 
-- **Language coverage.** With more than 50 languages, LingQ covers far more than Zenzu's four.
+- **Language coverage.** With more than 50 languages, LingQ covers far more than Zenzu's five.
 - **A ready library.** You can start reading and listening immediately without finding your own material.
 - **Reading-first immersion.** If your main goal is extensive reading and listening, LingQ's lesson view and word-status tracking are designed for exactly that.
 
@@ -44,4 +44,4 @@ sources:
 
 ## Bottom line
 
-LingQ is the broader platform for input-heavy learning across many languages. Zenzu is the sharper tool if you learn one of its four languages and want what you read and watch to stick through spaced repetition.
+LingQ is the broader platform for input-heavy learning across many languages. Zenzu is the sharper tool if you learn one of its five languages and want what you read and watch to stick through spaced repetition.

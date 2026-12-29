@@ -17,8 +17,7 @@
     "subheadline": "Cole um link do YouTube — seus cartões estão prontos. O mesmo com podcasts, artigos e livros.",
     "ctaSecondary": "Veja como funciona",
     "appStoreBadge": "Já disponível no iOS e Android",
-    "supported": "Inglês · Alemão · Francês · Espanhol",
-    "comingSoon": "Português — em breve"
+    "supported": "Inglês · Alemão · Francês · Espanhol · Português"
   },
   "screens": {
     "title": "Uma olhada por dentro",
@@ -122,7 +121,7 @@
     },
     "courses": {
       "title": "Cursos com IA",
-      "desc": "Lições de gramática e vocabulário para inglês, alemão, francês e espanhol — preparadas com antecedência e organizadas por nível QECR, de A1 (iniciante) a C1 (avançado).",
+      "desc": "Lições de gramática e vocabulário para inglês, alemão, francês, espanhol e português — preparadas com antecedência e organizadas por nível QECR, de A1 (iniciante) a C1 (avançado).",
       "more": {
         "what": "Avance por lições de gramática e vocabulário de inglês, alemão, francês ou espanhol, nível a nível a partir do A1 e até o C1 onde as lições estão prontas. Uma lição só aparece quando há uma versão pronta para o seu idioma; os cursos de alemão, francês e espanhol também usam a versão em inglês. Por isso, por enquanto, alguns pares de idiomas têm só parte das lições ou ainda nenhuma. As palavras de uma lição podem ir para os seus baralhos para revisão.",
         "how": "Uma lição tem etapas como palavras novas, gramática, um diálogo e uma recapitulação, cada uma com exercícios: múltipla escolha, lacunas, associação, montagem de frases e ditado. As lições seguintes retomam palavras anteriores com a tradução. Um teste de nivelamento curto define seu nível; todos os níveis até ele ficam abertos, e sem o teste você começa no A1.",
@@ -338,7 +337,7 @@
       },
       {
         "q": "Quais idiomas posso aprender com o Zenzu?",
-        "a": "Inglês, alemão, francês e espanhol. O português chega em breve. A interface e a coach de IA funcionam em português, inglês, ucraniano, alemão, francês e espanhol."
+        "a": "Inglês, alemão, francês, espanhol e português (do Brasil). A interface e a coach de IA funcionam em português, inglês, ucraniano, alemão, francês e espanhol."
       },
       {
         "q": "Em quais dispositivos o Zenzu funciona?",
